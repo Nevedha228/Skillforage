@@ -1,26 +1,102 @@
-# SkillForge AI
+# SkillForge AI 🚀
 
-**From Zero to Interview-Ready** — a role-aware career preparation platform built with React + Vite, FastAPI, and SQLite.
+**From Zero to Interview-Ready** — An AI-powered career preparation platform built with React.js, FastAPI, and SQLite.
 
-## Run locally (Windows / PowerShell)
+## 📌 About the Project
 
-### 1. Backend
+SkillForge AI is a career development platform designed to help students prepare for their careers and become interview-ready.
+
+It helps students identify skill gaps, explore career opportunities, analyze resumes, follow personalized learning roadmaps, and improve their interview preparation.
+
+## ✨ Key Features
+
+- **Resume Analysis:** Upload resumes and receive ATS-style feedback and improvement suggestions.
+- **Career Discovery:** Explore career opportunities and understand role requirements.
+- **Skill Gap Analysis:** Identify missing skills based on career goals.
+- **Personalized Learning Roadmaps:** Follow structured learning paths to improve technical skills.
+- **Learning Hub:** Access learning resources and track learning progress.
+- **Mock Interviews:** Practise interview questions and evaluate readiness.
+- **Gamification:** Track progress through XP, milestones, streaks, and rewards.
+- **Market Intelligence:** Explore job opportunities and career-related information.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application functionality |
+| HTML5 | Webpage structure |
+| CSS3 | Styling and layout |
+| Vite | Frontend development and build tool |
+| Python | Backend programming |
+| FastAPI | Backend API development |
+| SQLite | Database |
+| SQLAlchemy | Database interaction |
+| React Router | Frontend navigation |
+| Recharts | Data visualization |
+
+## 🏗️ Project Architecture
+
+The application follows a client-server architecture.
+
+1. React.js handles the frontend and user interactions.
+2. FastAPI handles backend requests and application logic.
+3. SQLite stores application data.
+4. REST APIs enable communication between the frontend and backend.
+
+## 📂 Project Structure
+
+```text
+SkillForge-AI/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── hooks/
+│   │   └── api/
+│   └── package.json
+│
+├── backend/
+│   ├── app/
+│   ├── scripts/
+│   ├── requirements.txt
+│   └── .env.example
+│
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Python
+- Node.js and npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Nevedha228/Skillforage.git
+cd Skillforage
+```
+
+### 2. Backend Setup
 
 ```powershell
 cd backend
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
 pip install -r requirements.txt
 Copy-Item .env.example .env
-# Edit .env with your own API credentials when needed
 python -m scripts.seed_db
 uvicorn app.main:app --reload --port 8000
 ```
 
-If PowerShell blocks activation, run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in that terminal and activate again. Keep the backend terminal open.
+### 3. Frontend Setup
 
-### 2. Frontend (second terminal)
+Open another terminal:
 
 ```powershell
 cd frontend
@@ -28,56 +104,61 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite (normally `http://localhost:5173`). The Vite proxy forwards `/api` requests to FastAPI. API documentation is available at `http://localhost:8000/docs`.
+Open the local URL provided by Vite, normally:
 
-## Main capabilities
-
-- Email OTP registration/login and user-owned data.
-- Career Discovery with role details and explicit target-role confirmation.
-- Skill assessments, assessment history, skill evidence, and adaptive roadmap.
-- Learning Hub with quiz-gated lesson completion and idempotent XP.
-- Role-filtered project planner and coding practice with real execution where a supported sandbox/Judge0 is configured.
-- Market Intelligence with clearly labelled demo/imported/collected records and provider-supplied application links.
-- Resume parsing and ATS-style heuristic feedback; mock interviews and AI Recruiter fallback.
-- Active hackathon filtering, Emergency Mode, streaks, XP, and rewards.
-- **Career Journey & Motivation Engine:** the selected role and shared progress strip are visible across signed-in pages; readiness uses evidence from assessments, roadmap, role-matched projects, and completed interviews. It includes level progress, XP, milestones, and daily mission shortcuts. Switching target roles preserves a separate journey record for each role.
-
-Career readiness is an internal preparation indicator, **not** a job guarantee. Missing skill evidence contributes zero rather than assumed proficiency. XP is awarded by verified backend actions and duplicate grants are guarded where supported; mission cards are recommendations, not fake completion claims.
-
-## Configuration (`backend/.env`; template: `backend/.env.example`)
-
-| Variable | Purpose |
-|---|---|
-| `SMTP_*` | Email OTP delivery. Without SMTP, development OTP is printed in the backend console; configure SMTP for real email delivery. |
-| `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` | Optional live job search/sync. Restart the backend after changing values. Credentials being present does not guarantee provider availability. |
-| `LLM_API_KEY` | Optional Gemini/OpenAI-compatible AI Recruiter responses. Without it, the built-in fallback is used. |
-| `YOUTUBE_API_KEY` | Optional richer video search; fallback resources may use search links. |
-| `CODE_RUNNER_MODE` | `auto` by default. Local sandbox support is Linux-dependent; Windows users can use WSL2 or configure Judge0. |
-| `JUDGE0_URL`, `JUDGE0_API_KEY` | Optional remote code execution provider. |
-| `ADMIN_EMAILS` | Comma-separated accounts allowed to curate/import shared hackathon data. Empty means nobody has admin import access. |
-| `CORS_ORIGINS` | Allowed web origins; local Vite origins are the default. |
-
-Do not commit `.env` or database files. A clean database is created on startup and populated with bundled starter content by `python -m scripts.seed_db`.
-
-## Tests and validation
-
-```powershell
-cd backend
-python -m pytest -q
-
-# From frontend/
-npm test
-npm run build
-npx oxlint src
+```text
+http://localhost:5173
 ```
 
-The backend suite and new Career Journey tests are included in the project. The frontend build should be run after `npm install` in your environment.
+Backend API documentation:
 
-## Known limitations (not hidden)
+```text
+http://localhost:8000/docs
+```
 
-- Resume ATS scoring is a heuristic estimate, not a commercial employer ATS result.
-- Interview evaluation is educational rubric feedback and does not prove technical correctness or predict hiring outcomes.
-- Live job results depend on valid provider credentials, network access, provider terms, and the provider's current listings. Demo examples are explicitly labelled.
-- Hackathon feeds are not automatically refreshed from every event site; only eligible curated/verified records should be presented as active.
-- Browser code cannot monitor activity inside a separate local VS Code window. Project progress is recorded in the app, not inferred from external editor activity.
-- Code execution availability depends on a supported Linux sandbox or configured remote runner. A skipped test is not a live provider verification.
+## 🔐 Environment Configuration
+
+Configure the required environment variables in `backend/.env`.
+
+Optional integrations include:
+
+- SMTP configuration for email OTP delivery.
+- Adzuna credentials for live job search.
+- AI API credentials for AI Recruiter responses.
+- YouTube API credentials for learning resources.
+- Judge0 configuration for remote code execution.
+
+**Important:** Never upload API keys, passwords, or private credentials to GitHub.
+
+## 🚀 Future Enhancements
+
+- Improve AI-based career recommendations.
+- Enhance resume analysis and feedback.
+- Integrate additional job search providers.
+- Expand interview preparation features.
+- Improve personalized learning recommendations.
+
+## ⚠️ Limitations
+
+- Resume ATS scoring is an estimated heuristic score, not an actual employer ATS result.
+- AI interview feedback is intended for educational practice.
+- Live job results depend on external provider availability and valid credentials.
+- Code execution depends on the configured execution environment.
+
+## 👩‍💻 Project Information
+
+**Project Name:** SkillForge AI
+
+**Category:** AI-Powered Career Development Platform
+
+**Frontend:** React.js
+
+**Backend:** Python FastAPI
+
+**Database:** SQLite
+
+**GitHub:** https://github.com/Nevedha228/Skillforage
+
+---
+
+*SkillForge AI – From Zero to Interview-Ready.*
