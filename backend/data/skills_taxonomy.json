@@ -1,0 +1,343 @@
+[
+  {
+    "name": "Agile",
+    "category": "Product & Strategy",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Algorithms",
+    "category": "Software Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "AWS",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Bash",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "C++",
+    "category": "Software Engineering",
+    "synonyms": [
+      "c plus plus"
+    ],
+    "description": ""
+  },
+  {
+    "name": "CI/CD",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Computer Networks",
+    "category": "Security",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "CSS",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Cybersecurity",
+    "category": "Security",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Data Analysis",
+    "category": "Product & Strategy",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Data Structures",
+    "category": "Software Engineering",
+    "synonyms": [
+      "dsa"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Data Visualization",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "DBMS",
+    "category": "Databases & Storage",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Deep Learning",
+    "category": "AI & Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Docker",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Excel",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "FastAPI",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Git",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "HTML",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Integration Testing",
+    "category": "QA & Testing",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Java",
+    "category": "Software Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "JavaScript",
+    "category": "Web Development",
+    "synonyms": [
+      "js",
+      "node"
+    ],
+    "description": ""
+  },
+  {
+    "name": "JIRA",
+    "category": "Product & Strategy",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Kubernetes",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Linux",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Machine Learning",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "ml"
+    ],
+    "description": ""
+  },
+  {
+    "name": "MySQL",
+    "category": "Databases & Storage",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Node.js",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "NumPy",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Object Oriented Programming",
+    "category": "Software Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Operating Systems",
+    "category": "Security",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Pandas",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "Databases & Storage",
+    "synonyms": [
+      "postgres"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Postman",
+    "category": "QA & Testing",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Power BI",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Problem Solving",
+    "category": "Software Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Product Management",
+    "category": "Product & Strategy",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Prometheus",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Pytest",
+    "category": "QA & Testing",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Python",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "PyTorch",
+    "category": "AI & Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "React",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Redis",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "REST API",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Scikit-Learn",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Selenium",
+    "category": "QA & Testing",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "SQL",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Statistics",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "System Design",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Tableau",
+    "category": "Data & Analytics",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Tailwind CSS",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "TensorFlow",
+    "category": "AI & Engineering",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Terraform",
+    "category": "Cloud & Infrastructure",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "TypeScript",
+    "category": "Web Development",
+    "synonyms": [],
+    "description": ""
+  },
+  {
+    "name": "Unit Testing",
+    "category": "QA & Testing",
+    "synonyms": [],
+    "description": ""
+  }
+]
